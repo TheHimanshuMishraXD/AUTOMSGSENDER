@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_service_description">Paste the configured messages into the active app and activate its Send control.</string>
+</resources>
